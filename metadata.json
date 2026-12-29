@@ -1,0 +1,6 @@
+{
+  "name": "TruthShield AI – Fake News & Scam Detector",
+  "description": "Detect fake news, identify online scams, inspect suspicious URLs, and analyze screenshots with transparent AI-powered verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
